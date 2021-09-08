@@ -1,0 +1,1 @@
+![Icon image](https://github.com/ShockedPlot7560/FactionMaster/blob/master/icon.png)
