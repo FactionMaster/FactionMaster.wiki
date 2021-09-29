@@ -35,7 +35,8 @@ Go to the plugins folder and put the previously downloaded file there
 
 | Award name | Type | Description |
 | ---------- | :--: | ----------- |
-| Ally limit | allyLimit | Changes the maximum alliance limit |
-| Ally limit | allyLimit | Changes the maximum alliance limit |
-| Ally limit | allyLimit | Changes the maximum alliance limit |
-| Ally limit | allyLimit | Changes the maximum alliance limit |
+| Ally limit | allyLimit | Changes the maximum alliance limit for a faction |
+| Claim limit | claimLimit | Changes the maximum claim limit for a faction |
+| Home limit | homeLimit | Changes the maximum home limit for a faction |
+| Member limit | memberLimit | Changes the maximum member limit for a faction |
+| Power | power | Gives a specified amount of power |
