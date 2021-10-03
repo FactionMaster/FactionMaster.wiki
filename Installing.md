@@ -12,6 +12,10 @@ Go to the plugins folder and put the previously downloaded file there
 * Open the config.yml file with a text editor
 * In it, you will be able to configure most things, the only line that should not be changed is the first
 
+## Database installation
+* Put the right information in the config.yml file
+* Make sure you only have **SQLITE** or **MYSQL** in the PROVIDER field
+
 ## Translation settings
 * Open the translation.yml file
 * The ``default-translation`` line will be the default language of the command/language description for a new
