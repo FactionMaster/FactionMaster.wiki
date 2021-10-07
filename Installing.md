@@ -19,7 +19,7 @@ Go to the plugins folder and put the previously downloaded file there
 ## Translation settings
 * Open the translation.yml file
 * The ``default-translation`` line will be the default language of the command/language description for a new
-  * *Please fill in the indexes indicated on the following lines, type: FR / EN / SPA*
+  * *Please fill in the indexes indicated on the following lines, exemple: FR / EN / SPA*
 * **The rest of the lines do not normally need to be changed**
 
 ## Faction level settings
