@@ -2,8 +2,7 @@
 <h2>
     <details>
         <summary>Introduction</summary>
-        <ul>
-            <li><a href="https://github.com/FactionMaster/FactionMaster/wiki/How-it-works">How it works</a></li>
-        </ul>
+        <p>     </p><a href="https://github.com/FactionMaster/FactionMaster/wiki/How-it-works">How it works</a>
+        <p>     </p><a href="https://github.com/FactionMaster/FactionMaster/wiki/How-it-works">How it works</a>
     </details>
 </h2>
