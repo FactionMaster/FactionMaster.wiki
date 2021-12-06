@@ -1,1 +1,1 @@
-# [Welcome to the FactionMaster Wiki](https://github.com/FactionMaster/FactionMaster/wiki)
+# [FactionMaster Wiki](https://github.com/FactionMaster/FactionMaster/wiki)
