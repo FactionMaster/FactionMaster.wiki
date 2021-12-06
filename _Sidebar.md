@@ -1,4 +1,6 @@
 # [FactionMaster Wiki](https://github.com/FactionMaster/FactionMaster/wiki)
-<details>
-#<summary>Introduction</summary>
-</details>
+<h2>
+    <details>
+        <summary>Introduction</summary>
+    </details>
+</h2>
